@@ -1,7 +1,7 @@
-! Update on 2026-12-02 23:22:23 (Beijing Time)
-! Generated on 2026-12-02 23:22:23 (Beijing Time)
+! Update on 2026-12-04 04:01:39 (Beijing Time)
+! Generated on 2026-12-04 04:01:39 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29255
+! Total domestic rules: 29256
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29258,3 +29258,4 @@ amj30.com##.amj-ad-slot
 ||yxgpywaskxbogz.com^
 ||bid.buluken.com^
 daily.co.jp#%#//scriptlet('remove-node-text', 'script', '||(window[')
+||wackighuqaposf.com^

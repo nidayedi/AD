@@ -1,7 +1,7 @@
-! Update on 2026-12-04 04:01:39 (Beijing Time)
-! Generated on 2026-12-04 04:01:39 (Beijing Time)
+! Update on 2026-12-05 09:28:31 (Beijing Time)
+! Generated on 2026-12-05 09:28:31 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29256
+! Total domestic rules: 29259
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29259,3 +29259,6 @@ amj30.com##.amj-ad-slot
 ||bid.buluken.com^
 daily.co.jp#%#//scriptlet('remove-node-text', 'script', '||(window[')
 ||wackighuqaposf.com^
+bembed.net,coolors.co,embedv.net,erome.com,fusevideo.net,gaystream.click,go-streamer.net,kropic.com,listeamed.net,pistona.xyz,tioplayer.com,v6embed.xyz,vembed.net,vgembed.com,vgfplay.xyz,vid-guard.com##body > a[target="_blank"]
+||atuxgizstgpwkl.com^
+||udyfuqdqndbwef.com^

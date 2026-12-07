@@ -1,7 +1,7 @@
-! Update on 2026-12-06 08:41:13 (Beijing Time)
-! Generated on 2026-12-06 08:41:13 (Beijing Time)
+! Update on 2026-12-07 08:49:16 (Beijing Time)
+! Generated on 2026-12-07 08:49:16 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29261
+! Total domestic rules: 29262
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29264,3 +29264,4 @@ bembed.net,coolors.co,embedv.net,erome.com,fusevideo.net,gaystream.click,go-stre
 ||udyfuqdqndbwef.com^
 ||ywasssvozjbewl.com^
 ||hw8jjyemv9.com^
+kankanews.com##.download-app

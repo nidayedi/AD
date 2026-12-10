@@ -1,7 +1,7 @@
-! Update on 2026-12-09 11:58:33 (Beijing Time)
-! Generated on 2026-12-09 11:58:33 (Beijing Time)
+! Update on 2026-12-10 15:59:30 (Beijing Time)
+! Generated on 2026-12-10 15:59:30 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29277
+! Total domestic rules: 29281
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29280,3 +29280,7 @@ pidlio.com,opatil.com,dein-ort.de,mini.surveyenquete.net,hartico.tv,agendazdsp.b
 ||evpp1ve9p.com^
 adbull.me,bravofly.com,cdromance.com,download.pixelexperience.org,ernesto.it,fcportables.com,file-upload.com,freemcserver.net,gameinfo.io,gofobo.com,hdwallpapers.in,informer.com,javadecompilers.com,linkjust.com,livenewschat.eu,magesy.blog,majesy.com,medicalnewstoday.com,onlinemschool.com,onvasortir.com,randomlists.com,short.am,socks24.org,thewindowsclub.com,trackitonline.ru,up-4ever.com,updatesmarugujarat.in,uploadcloud.pro,zeperfs.com##.adsbygoogle
 m.yahoo.co.jp##div[id^="yads_all_"]
+||danet.vn/_next/static/chunks/*.js$script,replace=/=window\.google\?\.ima;if/=window.google?.ima;return false;if/
+||danet.vn/_next/static/chunks/*.js$script,replace=/performance\.now\(\);try\{let b=await fetch/performance.now();return false;try{let b=await fetch/
+danet.vn##.welcome-ad-container
+@@||danet.vn^$generichide

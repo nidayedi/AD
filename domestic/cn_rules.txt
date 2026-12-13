@@ -1,7 +1,7 @@
-! Update on 2026-12-12 17:59:00 (Beijing Time)
-! Generated on 2026-12-12 17:59:00 (Beijing Time)
+! Update on 2026-12-13 15:48:35 (Beijing Time)
+! Generated on 2026-12-13 15:48:35 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29282
+! Total domestic rules: 29283
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29285,3 +29285,4 @@ m.yahoo.co.jp##div[id^="yads_all_"]
 danet.vn##.welcome-ad-container
 @@||danet.vn^$generichide
 lifeshift-inc.com###lstc-bar[aria-label="無料で試す"]
+pixiv.net##div[style^="height: calc"][style$="max-height: 345px;"]

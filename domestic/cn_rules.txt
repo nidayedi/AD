@@ -1,7 +1,7 @@
-! Update on 2026-12-17 08:41:21 (Beijing Time)
-! Generated on 2026-12-17 08:41:21 (Beijing Time)
+! Update on 2026-12-18 06:38:13 (Beijing Time)
+! Generated on 2026-12-18 06:38:13 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29293
+! Total domestic rules: 29297
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29296,3 +29296,7 @@ pixiv.net##div[style^="height: calc"][style$="max-height: 345px;"]
 ||rtb-eu.bidargo.com^
 ||rtb-apac.blastmedia.site^
 daily.co.jp##iframe[id^="ad-"]
+||dszhibo.cc/tv/plus/load_dataapi.php
+||meta.rtb.hurelax.com^
+dszhibo.cc#%#//scriptlet('abort-on-property-read', 'PynfdU')
+dszhibo.cc##+js(abort-on-property-read, PynfdU)

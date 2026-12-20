@@ -1,5 +1,5 @@
-! Update on 2026-12-20 05:48:01 (Beijing Time)
-! Generated on 2026-12-20 05:48:01 (Beijing Time)
+! Update on 2026-12-21 06:01:27 (Beijing Time)
+! Generated on 2026-12-21 06:01:27 (Beijing Time)
 ! Domestic rules (China IP location)
 ! Total domestic rules: 29301
 

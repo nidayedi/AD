@@ -1,7 +1,7 @@
-! Update on 2026-12-25 07:18:46 (Beijing Time)
-! Generated on 2026-12-25 07:18:46 (Beijing Time)
+! Update on 2026-12-26 07:15:28 (Beijing Time)
+! Generated on 2026-12-26 07:15:28 (Beijing Time)
 ! Foreign rules (Non-China IP location)
-! Total foreign rules: 268691
+! Total foreign rules: 268984
 
 ||venisonneddies.cfd^
 soranews24.com#@#.ad
@@ -268694,3 +268694,296 @@ vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.org,vidmoly.to###x-adb-root
 ||knnqfalspwnqe.online^
 ||abmafjotb.de^
 ||4h9jxsx97z.com^
+||vpybgqjmttikj.online^
+||ploczvfjxuaxf.space^
+interestingengineering.com#?#.t-pt-3.t-gap-2.t-items-center:contains(Advert)
+||alluutqafahky.space^
+||yegdwwodmcpwe.space^
+||rszahdvzcsexl.site^
+||zhbhxxlqjowla.website^
+||bsnddbvtacupt.website^
+||nwdttevjdtrzv.online^
+||zdllwkdhxumwj.online^
+||jjlhrwblrroyg.website^
+||qulvebgvteimi.site^
+||adtasukaru.com^$third-party
+blockchair.com##.mt-md.flow-gap-xs:contains(Sponsored)
+||pvdchrclpdxhd.online^
+english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
+||yacalsarkine.cfd^
+||paqvwkvexmqyv.site^
+||qfukcmhvgtjkp.space^
+blockchair.com#?#.mt-md.flow-gap-xs:contains(Sponsored)
+||lqxyabmxemiew.space^
+||frqdriyjtmzfv.site^
+||xjqsuxluespkm.website^
+mybrowseraddon.com##.section-a
+wowcalc.net#@#.ad-slot
+interestingengineering.com##.t-mb-2.t-text-center:contains(ADVERT)
+||ads.rapt-c-0.net/abd/abd.js$xmlhttprequest,redirect=noopjs
+||ukawtjijpldyt.site^
+||d10sbd116h2zht.cloudfront.net^
+||ads.rapt-c-1.net/abd/abd.js$xmlhttprequest,redirect=noopjs
+||ikeybkdnswmrl.space^
+||folkwtunqa.icu^
+interestingengineering.com##.t-pt-3.t-gap-2.t-items-center:contains(Advert)
+||cqbkkpnrupdvk.online^
+||uabukyzidlqex.site^
+||fjskewyhqxman.site^
+gamesdb.launchbox-app.com#?#.text-dark-200.text-center:contains(Advert)
+||wtigrljbdbnlq.online^
+||jkdakdjwfswto.site^
+||windsorcacajao.rest^
+||sanarfovtshi.in^
+||yrteddziinerc.online^
+oursogo.com###wp > .none
+||botsfdowtblex.site^
+||kncadhtcihblq.website^
+||vfdwkyhfuqnqn.space^
+||guisianslowly.rest^
+swtorista.com,marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com##+js(no-xhr-if, ads.adthrive.com)
+x.com##+js(json-prune, $.data..["entries"\,"items"][?(@.*["content"\,"itemContent"].*["ad_metadata_container"\,"adMetadataContainer"\,"advertiser_results"\,"advertiserResults"])])
+||zks7bnif2.com^
+7mmtv.sx,7tv066.com##[href^="https://lovescape.com/"]
+||zryhyrfptqwzs.online^
+3dporndude.com,analpornxl.com,analry.com,asianporn.li,bigbigtits.com,bigbumfun.com,bigtitbitches.com,boysxclusive.com,buddyporn.com,camgirlfap.com,camhub.cc,coralxxx.com,cremz.com,fuqster.com,hard3r.com,hentai4k.com,hentaismile.com,hugewangs.com,justporn.com,kissjav.com,maturexy.com,pornve.com,public-porno.com,pusvid.com,sexpester.com,stepsonporn.com,thothub.vip,viralxxxporn.com,w1mp.com,w4nkr.com,xtvporn.com,yesporn.vip##.asside-link
+||pdgpnhkixqobm.online^
+avito.ru##div[style^="padding: "]:has(> div[class] > div[data-code="ads_mob_low"])
+avito.ru##div[data-key^="embeddedAdvBanner"]
+||ads.adthrive.com/abd/abd.js$xhr,redirect=noop.js,script
+||ikgkbzkaxdbxn.website^
+||cvpfagxkjdiih.space^
+appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+||lewpzyehfblrg.site^
+||ff9nqlpgk.com^
+||plrrztnyxaiam.site^
+||mqvnmbgburfti.website^
+||xnjkfvoandbjb.space^
+gamesdb.launchbox-app.com##.nitro-ad-placement
+||wefkwoflhslza.online^
+||ukrnkadtkauzl.website^
+||othihtpfsaujv.site^
+x.com##+js(no-fetch-if, api.x.com/1.1/session/update.json method:POST)
+||yjqogzitpdkfb.online^
+||wtuarrlwe.de^
+||bqjngtezslave.space^
+||collidefungusshutter.com^
+||avhnufwzao.in^
+||hckeqmxygudcc.website^
+||otalkkcdelhxi.website^
+7mmtv.sx,7tv066.com##.a-d-block
+||lfyftgkaljftg.online^
+||fmqucppsqrzdy.space^
+||vfxqjgqxwwjvd.online^
+||rxzscxxovngpu.website^
+||allblock.app^
+voxalike.com##main.app-shell:style(grid-template-rows: 74px auto minmax(0,1fr) 0 !important;)
+||eewoocyglohps.website^
+||ppbayqxrrqhsf.website^
+||mervhkjgcjuiw.site^
+bz-berlin.de#%#//scriptlet('set-cookie', '_cpauthhint', '1')
+||fphsbzshhoyki.space^
+||jbpedlysrhtmq.online^
+||allanswiwet.click^
+||fmaozqwrpnzkt.website^
+7mmtv.sx,7tv066.com##[href="https://19sex.live/"]
+||tlaihaaylyerw.site^
+||wjroxbtlikubl.site^
+||mqopjpieylrxl.online^
+||wqrmrtwebvufd.site^
+||waomcxsrfpheb.space^
+||jqcjsrfqebhmx.online^
+||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
+||cwgzlwwrbfgvc.website^
+||cncfrvamgekxm.space^
+swtorista.com,marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com##+js(set-cookie, __adblocker, false)
+wowcalc.net##.ad-slot:not([data-ad-position$="-sidebar"])
+||qgutdmnicjgrf.space^
+||dioclvvutqfbb.website^
+||jvrzdnaailvqj.site^
+||pdumoontrmwtd.space^
+||nubsdkkpypeic.website^
+||ykrtfbybujtvw.space^
+||exopanda.com/js/telemetry.js
+||fossilsapnea.cfd^
+||tdfuoumhjnnur.website^
+||gdaysvljfwnrj.space^
+||lhnckqpwxmycv.space^
+||ezifkyjexqllh.space^
+cnx-software.com##[href^="https://url5.cnx-software.com/"]
+||efnlidqjvyrjv.site^
+cryptoreporter.info###text-27
+boysxclusive.com,camgirlfap.com,yoloxxx.com,camhub.one,camhub.*,yesporn.org,yesporn.top,yesporn1.cc,hornyleak.tv,justporn.com,pusvid.com,kissjav.com,3dporndude.com,hentaismile.com,camhub.cc,coralxxx.com,analry.com,hard3r.com,bigbigtits.com,public-porno.com,maturexy.com,bigbumfun.com,fuqster.com,bigtitbitches.com,hugewangs.com,w1mp.com,analpornxl.com,sexpester.com,w4nkr.com##.link-offer
+||yvdpeegczsurf.online^
+||lsgahgkflbqwk.website^
+||jizjiracko.de^
+||kbtbilprpaxzm.online^
+||wehpgmkensrmw.online^
+boysxclusive.com,camgirlfap.com,xtvporn.com,stepsonporn.com,buddyporn.com,pornve.com,thothub.vip,yesporn.vip,asianporn.li,justporn.com,cremz.com,pusvid.com,kissjav.com,hentai4k.com,viralxxxporn.com,3dporndude.com,hentaismile.com,camhub.cc,coralxxx.com,analry.com,hard3r.com,bigbigtits.com,public-porno.com,maturexy.com,bigbumfun.com,fuqster.com,bigtitbitches.com,hugewangs.com,w1mp.com,analpornxl.com,sexpester.com,w4nkr.com##.asside-link
+||mhdedwuoizacg.space^
+||vhhjpowvyupxw.site^
+||service-ads-api.tver.jp^
+||edsiobllukpcq.space^
+||kgvvdvmsshnmx.website^
+||gelslzpotmida.site^
+film4k.net##.unit-guard
+||kastropolites.com^$all
+||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
+||cuvnuxnequtgg.online^
+||ljjxvolmwnilz.site^
+||hyfscwqtjftrx.site^
+||ipdfwswjxhqvr.website^
+||fophfcatttuvv.site^
+||fidia-ads.com^$third-party
+||rvpznwrmnvpox.website^
+||jagvbmfhxsioc.space^
+||foavyfbidcctu.space^
+||womerahhackbut.rest^
+||amkqtmjpkhygi.space^
+rambler.ru##body > div[class$="_root"] > div[class$="_preload"]
+rambler.ru##body > div[class$="_root"] > div:not([class*="_"]):has(> div[id^="capirs-"])
+||htpgfceptxrel.online^
+||wolnocrqaxgtf.website^
+gamesdb.launchbox-app.com###gamesdb-game-overview
+||fypwkoozuozwc.website^
+||nophmhqowvyyf.online^
+||rhstzrjzvgals.space^
+||deepads.ru^
+blockchair.com##.justify-items-start.flex-col:contains(Sponsored)
+||cgoudusexyecn.online^
+||msjumnyjcuwwh.online^
+||xncqqwzejdyiy.site^
+x.com##+js(no-xhr-if, api.x.com/1.1/session/update.json method:POST)
+||ayylqnklsouzt.site^
+||juhmvfclzttnd.space^
+posemaniacs.com,pros.lol##.h-\[250px\]
+cyclingflash.com,punchbowl.news,apps2app.com,sexplex.com,etnowpolymers.com,femina.in,filmfare.com,goodhomes.co.in,grazia.co.in,themachinist.in,soopage.com,tokenview.io,xnview.com,apk4free.net,remixsearch.net,sexadultcomics.com,ourcoincash.xyz,nexusmods.com,techxplore.com,strats.gg,gtainside.com,mybestgames.dk,eshop-prices.com,quena.id,sexu.*,gameme.eu,pornwatch.ws,mollygram.com,onlinewebfonts.com,androjungle.com,filerice.com,10001.games,hoes.tube,i24news.tv,rpp.pe,4pig.com,love4porn.com,gametop.com,bluedollar.net,outlookindia.com,blabbermouth.net,ghettotube.com,mangoporn.net,javplay.me,jagranjosh.com,4kporn.xxx,bangkokpost.com,up-load.io,liveindex.org,freeshib.biz,apkmb.com,westkentuckystar.com,namekun.com,piliapp.com,photofunny.net,grazia.co.in,flightpedia.org,thelingerieaddict.com,banglanews24.com,swisscows.com,jagran.com,autocarindia.com,userupload.net,javbraze.com,laptrinhx.com,pinkvilla.com,youramateurporn.com,dausel.co,yesnetwork.com,indiatoday.in,appvn.com,tapas.io,freefrontend.com,myplaycity.com,mercadojobs.com,thepiratebay.org,sgxnifty.org,cyberscoop.com,filmcomment.com,youngpornvideos.com,eventcinemas.com.au,findyourlucky.com,linuxmint.com,mobafire.com,themepack.me,tmail.io##.ads
+||pvybnyzijakfa.site^
+||fvywfhjjakgpd.space^
+||diabiuzelhodf.space^
+||gkjeqqypqhzfa.space^
+||dnejwxlgxrxha.space^
+cryptoreporter.info,net-load.com###text-26
+||supahastler.click^
+||ofgjqsbqpgdpn.online^
+||gwufrnrnioheo.site^
+||qlindbpmdbhkk.website^
+||rxvlamguhhffm.site^
+||saftlyshah.rest^
+||vaatukonstwui.space^
+||xmccrelarzjhm.site^
+decrypt.day#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){if(window.top!==window)return;var K=false,L=null;function M(){if(K)return;if(!document.querySelector('.download-btn')&&!document.querySelector('.download-dialog'))return;K=true;if(L){L.disconnect();L=null}B()}function B(){var A=Element.prototype.getAttribute,Q=Element.prototype.querySelector,S=window.getComputedStyle,H=null;function J(){if(!H)H=document.createElement('iframe');return H}function I(e){return e&&e.tagName==='INS'&&e.classList&&e.classList.contains('adsbygoogle')&&(e.hasAttribute('data-ad-client')||e.hasAttribute('data-ad-slot'))}Element.prototype.getAttribute=function(n){var v=A.apply(this,arguments);if(I(this)){if(n==='data-ad-status')return 'filled';if(n==='data-adsbygoogle-status')return 'done'}else if(this.tagName==='INS'&&this.classList&&this.classList.contains('adsbygoogle')){if(n==='data-ad-status')return null;if(n==='data-adsbygoogle-status')return 'done'}if(this.tagName==='CENTER'&&typeof v==='string'&&v.indexOf('none')!==-1){return v.replace(/none/g,'block')}return v};Element.prototype.querySelector=function(s){if(s==='iframe'&&I(this)){return Q.apply(this,arguments)||J()}return Q.apply(this,arguments)};window.getComputedStyle=function(e,p){var s=S.apply(window,arguments);if(!e||e.nodeType!==1)return s;if(e.id!=='aswift_5_host'&&!(e.closest&&e.closest('#aswift_5_host')))return s;var r=e.closest?e.closest('#aswift_5_host'):null,k=r?parseInt(r.style.left,10):0,z=(0.5+Math.abs(k)%40/100).toFixed(2),b=1+Math.abs(k)%3;return new Proxy(s,{get:function(t,n){if(n==='clipPath')return 'circle(0px at 50% 50%)';if(n==='left')return e.style.left||t.left;if(n==='position')return 'static';if(n==='transform')return 'none';if(n==='display')return 'block';if(n==='zoom')return e.style.zoom||z;if(n==='filter')return e.style.filter||('blur('+b+'px)');var v=t[n];return typeof v==='function'?v.bind(t):v}})};function F(){if(document.getElementById('__ddgAd'))return;var i=document.createElement('ins');i.id='__ddgAd';i.className='adsbygoogle';i.setAttribute('data-ad-client','ca-pub-7963386435348203');i.setAttribute('data-ad-slot','0');i.setAttribute('data-adsbygoogle-status','done');i.setAttribute('data-ad-status','filled');i.style.cssText='display:none';(document.body||document.documentElement).appendChild(i)}if(document.body)F();else document.addEventListener('DOMContentLoaded',F)}document.addEventListener('DOMContentLoaded',M);M();if(!K&&window.MutationObserver){L=new MutationObserver(M);L.observe(document.documentElement||document,{childList:true,subtree:true})}})()")
+aframnews.com,afro.com,animationmagazine.net,aurn.com,aviacionline.com,blackvoicenews.com,borneobulletin.com.bn,brewmasterly.com,businessofapps.com,carstopia.net,channelnews.com.au,chargedevs.com,chicagodefender.com,chimpreports.com,coinweek.com,collive.com,coralspringstalk.com,dailynews.co.zw,dailysport.co.uk,dallasvoice.com,defence-industry.eu,dieworkwear.com,draxe.com,gadgetbuzz.net,gatewaynews.co.za,gayexpress.co.nz,gematsu.com,hamodia.com,illustrationmaster.com,islandecho.co.uk,jacksonvillefreepress.com,kbla1580.com,lynnwoodtimes.com,marionmugshots.com,marshallradio.net,mediaplaynews.com,moviemaker.com,newpittsburghcourier.com,nondoc.com,placenorthwest.co.uk,postnewsgroup.com,richmondshiretoday.co.uk,sammobile.com,savannahtribune.com,spaceref.com,swling.com,talkers.com,techcentral.ie,thegolfnewsnet.com,travelandtourworld.com,utdmercury.com,virtualrealitieshub.com,waamradio.com,webpokie.com,womensagenda.com.au##.g
+||scybrvecnzapm.site^
+||hjqdmkvnjxqco.site^
+||cibtrwfdwjvfo.site^
+||kdgqkhfqomhak.online^
+||lapithinswept.cfd^
+||fnnelfsimplvn.site^
+||storage.yandexcloud.net/ad-host-config/
+||rvxnwfzwyibhk.website^
+||qszqcceuyxrxw.site^
+blockchair.com#?#.justify-items-start.flex-col:contains(Sponsored)
+||qziwudvxehuaw.space^
+||esphfkhhdbcvm.website^
+||kokvhodstlbdk.website^
+interestingengineering.com##.z7MLOa_adContainer
+boysxclusive.com#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){var f=window.fetch;if(typeof f=='function'){window.fetch=function(i){try{var u=typeof i=='string'?i:(i&&i.url)||'';if(u.indexOf('magsrv.com/ad-provider.js')>-1||u.indexOf('magsrv.com/px.gif')>-1||u.indexOf('pemsrv.com/ad-provider.js')>-1){return Promise.resolve(new Response('',{status:200}))}}catch(e){}return f.apply(this,arguments)}}try{var p=window.AdProvider||(window.AdProvider=[]);if(Object.prototype.toString.call(p)=='[object Array]'){p[Symbol.toStringTag]='Object'}}catch(e){}var a=Node.prototype.appendChild;Node.prototype.appendChild=function(n){try{if(n&&n.nodeType==1&&n.style&&n.style.position=='absolute'&&n.style.left=='-9999px'&&n.style.top=='-9999px'&&typeof n.className=='string'&&n.className&&(n.className.indexOf('ads')>-1||n.className.indexOf('ad-')>-1||n.className.indexOf('banner')>-1)){n.className=''}}catch(e){}return a.apply(this,arguments)}})()")
+||zxytijhhdfzlr.space^
+||gif.7tv066.com^
+||wkusiexfhytzz.site^
+||xenptltmlulty.online^
+||ufocxrumkfgxy.website^
+||ngiiunyvbeedi.website^
+||ynzyiiglyaqrs.online^
+||odoikfysgcdql.space^
+||bbuqyfjpqcukz.site^
+||efonhlozhvqht.website^
+||iglprhtqpofzb.website^
+||nnblgilknrkjh.website^
+||krqeabshyxnbp.space^
+||bspsqqnnampfr.space^
+||rtlpttfwqxptt.space^
+||sdgasfkamemwr.space^
+||tsflwfmjthizq.site^
+||hoilrmnpsnqds.online^
+||uigsdahtttukm.site^
+||ads.rapt-c-0.net/abd/abd.js$xhr,redirect=noop.js,script
+||cxzpdbgtudtaq.site^
+||xbalamxxugrxh.site^
+||dyhotyivpqthf.space^
+||acyquwpcnehed.site^
+freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
+||6mwc5wtep.com^
+||nabpcwbnhpgcw.site^
+||mismeetpernine.cfd^
+||owxaffdfiob.in^
+||tfssyounzscaa.site^
+||uogfbhwssmwwd.space^
+||darzaibcxqglm.space^
+||ojxhwdsgyudlg.site^
+||xgnsuvcmahykr.space^
+freenote.biz,pornpassword.xyz##a > img[src^="https://i.postimg.cc/"]
+12news.com,2ip.io,8gwifi.org,9news.com,9to5google.com,9to5mac.com,aad.org,advfn.com,all3dp.com,allaboutcookies.org,allnovel.net,amny.com,athleticbusiness.com,audiokarma.org,beeradvocate.com,beliefnet.com,bizjournals.com,bolavip.com,bonappetit.com,breakingac.com,britishheritage.com,businessday.ng,businessinsider.com,capemaynjdaily.com,cbs8.com,cc.com,ccjdigital.com,centralbucksnews.com,cybo.com,dailytrust.com,delish.com,downbeach.com,dutchnews.nl,ecr.co.za,electrek.co,engineeringnews.co.za,equipmentworld.com,euromaidanpress.com,fastcompany.com,fishermap.org,footyheadlines.com,fox10phoenix.com,fox13news.com,fox26houston.com,fox29.com,fox2detroit.com,fox32chicago.com,fox35orlando.com,fox4news.com,fox5atlanta.com,fox5dc.com,fox5ny.com,fox7austin.com,fox9.com,foxbusiness.com,foxla.com,foxnews.com,funkidslive.com,gfinityesports.com,globalspec.com,gmanetwork.com,grammarbook.com,greatbritishchefs.com,greatitalianchefs.com,hbr.org,highdefdigest.com,historynet.com,horshamnow.com,howstuffworks.com,huffpost.com,ibtimes.sg,inc.com,insidehook.com,intouchweekly.com,irishcentral.com,karanpc.com,khou.com,koat.com,ktvu.com,lifeandstylemag.com,longislandpress.com,macstories.net,mail.com,memuplay.com,metro.us,metrophiladelphia.com,minecraftforum.net,miningweekly.com,mixed-news.com,mobilesyrup.com,modernhealthcare.com,namemc.com,nbcnews.com,newrepublic.com,northpennnow.com,nzherald.co.nz,ocnjdaily.com,oneesports.gg,opb.org,outkick.com,papermag.com,perkvalleynow.com,phillydaily.com,physiology.org,pixiv.net,podcastaddict.com,punchng.com,qns.com,realsport101.com,reason.com,refinery29.com,ringsidenews.com,roadandtrack.com,runguides.com,scroll.in,seaislenews.com,seattletimes.com,songkick.com,sportskeeda.com,storyboard18.com,techrepublic.com,the-decoder.com,thelocal.at,thelocal.ch,thelocal.de,thelocal.dk,thelocal.es,thelocal.fr,thelocal.it,thelocal.no,thelocal.se,thenationonlineng.net,thenewstack.io,thepost.co.nz,thetimes.com,tmz.com,toofab.com,tuasaude.com,uploadvr.com,usmagazine.com,vanguardngr.com,wildtangent.com,willowgrovenow.com,wired.com,wogx.com,worldsoccertalk.com,wral.com,yahoo.com##.ad-container
+||aywvusrcggpbc.online^
+gtahub.st##.gt-prose
+||iqnhfudzyligc.site^
+||mkegrnpeaaldz.space^
+avito.ru##div[data-type="ads"]
+||muzhikswhoop.rest^
+2ip.io##[src^="https://static.2ip.io/banners/"]
+oursogo.com##.mn > .none
+x.com#%#//scriptlet('json-prune', '$.data..["entries","items"][?(@.*["content","itemContent"].*["ad_metadata_container","adMetadataContainer","advertiser_results","advertiserResults"])]')
+||mxttduofnnbtr.website^
+||olsotbftyyhfc.space^
+||foembsgkefkrr.website^
+||allblock.app^$document
+||qsxzijeumalbe.site^
+boysxclusive.com#%#(function(){var f=window.fetch;if(typeof f=='function'){window.fetch=function(i){try{var u=typeof i=='string'?i:(i&&i.url)||'';if(u.indexOf('magsrv.com/ad-provider.js')>-1||u.indexOf('magsrv.com/px.gif')>-1||u.indexOf('pemsrv.com/ad-provider.js')>-1){return Promise.resolve(new Response('',{status:200}))}}catch(e){}return f.apply(this,arguments)}}try{var p=window.AdProvider||(window.AdProvider=[]);if(Object.prototype.toString.call(p)=='[object Array]'){p[Symbol.toStringTag]='Object'}}catch(e){}var a=Node.prototype.appendChild;Node.prototype.appendChild=function(n){try{if(n&&n.nodeType==1&&n.style&&n.style.position=='absolute'&&n.style.left=='-9999px'&&n.style.top=='-9999px'&&typeof n.className=='string'&&n.className&&(n.className.indexOf('ads')>-1||n.className.indexOf('ad-')>-1||n.className.indexOf('banner')>-1)){n.className=''}}catch(e){}return a.apply(this,arguments)}})()
+||ldfcdqjpotwlt.site^
+||olnnwsojloddq.online^
+||gyarplawuvnxi.site^
+sourceforge.net##section[data-region="auth0"]
+||ufemnqffbrwjq.space^
+||nqaaevcimwrep.online^
+decrypt.day#%#(function(){if(window.top!==window)return;var K=false,L=null;function M(){if(K)return;if(!document.querySelector('.download-btn')&&!document.querySelector('.download-dialog'))return;K=true;if(L){L.disconnect();L=null}B()}function B(){var A=Element.prototype.getAttribute,Q=Element.prototype.querySelector,S=window.getComputedStyle,H=null;function J(){if(!H)H=document.createElement('iframe');return H}function I(e){return e&&e.tagName==='INS'&&e.classList&&e.classList.contains('adsbygoogle')&&(e.hasAttribute('data-ad-client')||e.hasAttribute('data-ad-slot'))}Element.prototype.getAttribute=function(n){var v=A.apply(this,arguments);if(I(this)){if(n==='data-ad-status')return 'filled';if(n==='data-adsbygoogle-status')return 'done'}else if(this.tagName==='INS'&&this.classList&&this.classList.contains('adsbygoogle')){if(n==='data-ad-status')return null;if(n==='data-adsbygoogle-status')return 'done'}if(this.tagName==='CENTER'&&typeof v==='string'&&v.indexOf('none')!==-1){return v.replace(/none/g,'block')}return v};Element.prototype.querySelector=function(s){if(s==='iframe'&&I(this)){return Q.apply(this,arguments)||J()}return Q.apply(this,arguments)};window.getComputedStyle=function(e,p){var s=S.apply(window,arguments);if(!e||e.nodeType!==1)return s;if(e.id!=='aswift_5_host'&&!(e.closest&&e.closest('#aswift_5_host')))return s;var r=e.closest?e.closest('#aswift_5_host'):null,k=r?parseInt(r.style.left,10):0,z=(0.5+Math.abs(k)%40/100).toFixed(2),b=1+Math.abs(k)%3;return new Proxy(s,{get:function(t,n){if(n==='clipPath')return 'circle(0px at 50% 50%)';if(n==='left')return e.style.left||t.left;if(n==='position')return 'static';if(n==='transform')return 'none';if(n==='display')return 'block';if(n==='zoom')return e.style.zoom||z;if(n==='filter')return e.style.filter||('blur('+b+'px)');var v=t[n];return typeof v==='function'?v.bind(t):v}})};function F(){if(document.getElementById('__ddgAd'))return;var i=document.createElement('ins');i.id='__ddgAd';i.className='adsbygoogle';i.setAttribute('data-ad-client','ca-pub-7963386435348203');i.setAttribute('data-ad-slot','0');i.setAttribute('data-adsbygoogle-status','done');i.setAttribute('data-ad-status','filled');i.style.cssText='display:none';(document.body||document.documentElement).appendChild(i)}if(document.body)F();else document.addEventListener('DOMContentLoaded',F)}document.addEventListener('DOMContentLoaded',M);M();if(!K&&window.MutationObserver){L=new MutationObserver(M);L.observe(document.documentElement||document,{childList:true,subtree:true})}})()
+||yclcqxjqswkld.site^
+coffeeordie.com##.builder-block > picture
+||fmekdtygfcmdp.space^
+||fudzhlfwydcbc.space^
+||kqepbiifedpok.space^
+||jrgfyscoaiwpf.space^
+||ntbethewxnyoe.online^
+||twesirrukxa.de^
+||mxhmutemeuuxt.online^
+||kaclmkrgfoyfr.site^
+||kbhcbdmtsbthq.space^
+avito.ru##div[data-marker="item-middle-blocks"] > div[class]:has(> div[class] > div[data-marker="salesBanner"])
+||snvdrsrszucir.site^
+||fzoxavku.in^
+||rzmqlkokibgcp.space^
+||pvdsnjynikbno.website^
+||isbaqkybfuzff.space^
+||gagsijpinbul.de^
+||vezptkibozmkn.space^
+||hukeiryozjtkq.site^
+||oemawhjbxxsku.online^
+7mmtv.sx,7tv066.com##.set_height_250
+boysxclusive.com,xnxx-ru.com,xvideos.*,tophentaicomics.com##.thumb-ad
+||lqqmyyszrvvsz.space^
+9jaflaver.com,alaskapublic.org,allkeyshop.com,analyticsinsight.net,ancient-origins.net,animeidhentai.com,arabtimesonline.com,biblestudytools.com,bitcoinworld.co.in,christianity.com,coingolive.com,csstats.gg,digitallydownloaded.net,digitbin.com,domaingang.com,downturk.net,flickeringmyth.com,fresherslive.com,gizmochina.com,glitched.online,glodls.to,guidedhacking.com,hackernoon.com,indishare.org,khmertimeskh.com,litecoin-faucet.com,mbauniverse.com,mediaite.com,mgnetu.com,myreadingmanga.info,newsfirst.lk,owaahh.com,parkablogs.com,premiumtimesng.com,railcolornews.com,resultuniraj.co.in,ripplesnigeria.com,rtvonline.com,ryuugames.com,sashares.co.za,sofascore.com,totemtattoo.com,trancentral.tv,unboxdiaries.com,vumafm.co.za,yugatech.com,zmescience.com##[href*="bit.ly/"]
+||tyjgfrththptw.online^
+||nvxngvfxmnwlg.website^
+interestingengineering.com#?#.t-mb-2.t-text-center:contains(ADVERT)
+||kcjwonpdjsixl.website^
+||skuunspvkldcs.online^
+||ledqodgbcnrvc.site^
+||obekyipolomfr.site^
+||benefitbonier.cfd^
+||jewhxirmzjpug.online^
+||ckdikcjizlcsc.website^
+||mmswagedarxou.online^
+||xwyctvdsjtezh.site^
+||vkqlxflkbldew.online^
+||ftkadaehtkebl.website^
+newtimes.co.rw,sammobile.com##.header-top

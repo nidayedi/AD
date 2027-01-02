@@ -1,7 +1,7 @@
-! Update on 2027-01-01 07:57:24 (Beijing Time)
-! Generated on 2027-01-01 07:57:24 (Beijing Time)
+! Update on 2027-01-02 08:24:08 (Beijing Time)
+! Generated on 2027-01-02 08:24:08 (Beijing Time)
 ! Domestic rules (China IP location)
-! Total domestic rules: 29320
+! Total domestic rules: 29322
 
 ||jecromaha.info^
 ||jyozavobzrekb.top^
@@ -29323,3 +29323,5 @@ iqiyi.com##a[href^="https://ads."],#middle_banner_ad_bk
 ||ab.hc23.com^
 right.com.cn##body > #enshan_grid_wrap
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div > div[data-placeid]
+||rdhrtfdrttyuyk.world^
+webkaka.com###adMatrixContainer
